@@ -14,8 +14,8 @@ This is a static site, not a server AI integration. Photos are local and tempora
 ## Publish on GitHub Pages
 Upload the contents of this directory to the repository root on `main`. Under Settings → Pages, choose Deploy from a branch, `main`, `/(root)` and Save. HTTPS is recommended. No build step is required; `.nojekyll` preserves the static files.
 
-## v1.1.3
-A compact orange, gray and white interface inspired by the store-tool family; no changes to the import logic or label PDF template.
+## v1.1.4
+Restores the original warm editorial interface with the dark header, large serif headline and rounded cards. The public browser edition still retains no persistent drafts, and the import logic and print PDF are unchanged.
 
 ## Components
 The label type uses Caveat under the SIL Open Font License, and PDF creation uses pdf-lib under the MIT license. License notices are in `assets/`. Do not embed API credentials in any static site.
